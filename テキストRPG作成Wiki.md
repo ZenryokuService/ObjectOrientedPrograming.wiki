@@ -12,6 +12,8 @@
 2. ストーリーテキストで定義することにより、ストーリーや設定をカスタマイズできる。
 3. ストーリーテキストは記述方法が決まっている。
 
+[ソースコード](https://github.com/ZenryokuService/ObjectOrientedPrograming/tree/preceding1/src/main/java/jp/zenryoku/rpg)、[ドキュメント](http://htmlpreview.github.io/?https://github.com/ZenryokuService/ObjectOrientedPrograming/blob/preceding1/resources/docs/javadoc/index.html)
+
 ## ストーリーテキストの書き方
 ```
 # サンプルゲームストーリー
@@ -80,3 +82,5 @@
 # 名前:アイテム種類:効果[=|+|-|*|/]値:副作用:副作用の数値
 # カテゴリID:カテゴリ名:用途・説明:読み方
 ```
+## UMLについて
+
